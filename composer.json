@@ -1,5 +1,6 @@
 {
     "name": "messagecloud/messagecloud-coding-standard",
+    "type": "phpcodesniffer-standard",
     "license": "proprietary",
     "description": "MessageCloud Coding Standard",
     "require": {
